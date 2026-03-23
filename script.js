@@ -13,3 +13,9 @@ let Soma = numUm + numDois
 
 alert (`O resultado da soma é: ${Soma}.`);
 //alert(texto). ${} para fazer os resultados. 
+
+
+let multiplicacao = numUm * numDois;
+
+alert(`O resultado da multiplicação é: ${multiplicacao}`);
+
