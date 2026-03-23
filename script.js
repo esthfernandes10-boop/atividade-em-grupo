@@ -1,3 +1,4 @@
+
 let numUm = Number(prompt("insira o 1° número"));
 //let numUm = declarar variavel numero 1. Number(para operações com numero.). 
 let numDois = Number(prompt("insira o 2° número"));
@@ -19,3 +20,7 @@ let multiplicacao = numUm * numDois;
 
 alert(`O resultado da multiplicação é: ${multiplicacao}`);
 
+let Subtracao = numUm - numDois;
+//fiz o calculo da subtração
+alert (`O resultado é: ${Subtracao}`);
+//e mostrei o resultado
